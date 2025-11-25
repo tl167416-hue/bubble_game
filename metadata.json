@@ -1,0 +1,5 @@
+{
+  "name": "MindBubblesv2",
+  "description": "An interactive, AI-driven emotional visualization tool for stress relief. Pop bubbles tailored to your current mood with procedural audio and psychological guidance.",
+  "requestFramePermissions": []
+}
